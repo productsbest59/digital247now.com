@@ -76,7 +76,7 @@
   script.async = true;
   script.onload = () => {
     widget = window.turnstile.render(challenge, {
-      sitekey, action: 'contact', language: document.documentElement.lang === 'en' ? 'en' : 'he',
+      sitekey, action: 'contact', language: 'en',
       callback: value => {token = value;},
       'expired-callback': () => {token = '';},
       'error-callback': () => {token = ''; show('verification');}
